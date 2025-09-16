@@ -1,5 +1,5 @@
 import Title from "@/components/Title";
-import hero from "../../../../public/impact/hero.png";
+import hero from "../../../../public/backgrounds/teampicture.png";
 import Image from "next/image";
 
 export default function Hero() {
@@ -9,13 +9,13 @@ export default function Hero() {
         src={hero}
         priority
         placeholder="blur"
-        alt="Image: opening image to the website depicting team 479 as community members"
-        className="xl:w-1/2 rounded-lg mt-8 xl:mt-0"
+        alt="Image: opening image to the website depicting team 26014 as community members"
+        className="xl:w-1/2 rounded-lg mt-8 xl:mt-0 relative xl:-left-8"
       />
       <div className="xl:w-1/2 xl:mb-0 mb-6">
         <Title
-          bold="motivators,"
-          description="479's outreach fuels community impact through engaged collaboration and meaningful initiatives."
+          bold="impactful,"
+          description="26014's outreach fuels community impact through engaged collaboration and meaningful initiatives."
         />
       </div>
     </div>

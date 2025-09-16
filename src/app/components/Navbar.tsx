@@ -20,7 +20,7 @@ function Navlink({
   return (
     <Link
       href={href}
-      className={`w-full uppercase mb-[2px] md:mb-0 md:w-auto inline-block hover:-translate-y-1 duration-150 rounded-lg px-4 py-2 text-xs text-slate-500 tracking-wider hover:font-medium hover:bg-slate-100 hover:text-blue-600 ${
+      className={`w-full uppercase mb-[2px] md:mb-0 md:w-auto inline-block hover:-translate-y-1 duration-150 rounded-lg px-4 py-2 text-xs text-slate-500 tracking-wider hover:font-medium hover:bg-slate-100 hover:text-red-600 ${
         margin && "mr-2"
       }`}
     >
@@ -39,11 +39,11 @@ export default function Navbar() {
           <Link href="/" className="flex items-center cursor-pointer">
             <Image
               src={logo}
-              alt="Image: Stuy Fusion logo"
+              alt="Image: Ninjaboticslogo"
               className="h-10 w-10 mr-2"
             />
-            <span className="text-xl font-medium text-blue-500">
-              Stuy Fusion
+            <span className="text-xl font-medium text-red-500">
+              Ninjabotics
             </span>
           </Link>
           <RxHamburgerMenu

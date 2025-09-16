@@ -4,21 +4,19 @@ import zachary from "../../../../../public/team/zachary.jpg";
 
 export default function Members() {
   return (
-    <div className="gap-10 grid auto-rows-fr grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 mt-20">
+    <div className="gap-10 grid auto-rows-fr grid-cols-2 sm:grid-cols-2 lg:grid-cols-5 mt-20">
       {new Array(
-        { name: "Ryan Kim", role: "Driver", avatar, },
-        { name: "Kelly Lin", role: "Driver", avatar, },        
-        { name: "Kiran Yesley", role: "Coach", avatar, },
-        { name: "Brandon Ngyuen", role: "Veteran Programmer", avatar, },
-        { name: "Stephen Chen", role: "Veteran Engineer", avatar, },
-        { name: "Kayden Au", role: "Veteran Engineer", avatar, },
-        { name: "Zachary Aaron", role: "Veteran Engineer", avatar, },
-        { name: "Aidan Gray", role: "Rookie Engineer", avatar, },
-        { name: "Cassandra Chan", role: "Rookie Programmer", avatar, },
-        { name: "Erica You", role: "Rookie Engineer", avatar, },
-        { name: "Izo Kawaguchi", role: "Rookie Engineer", avatar, },
-        { name: "Gus Hurwitz", role: "Rookie Engineer", avatar, },
-        { name: "Tasfia Bideeta", role: "Rookie Engineer", avatar, },
+        { name: "Ved Dwivedi", role: "Porgramming Team", avatar, },
+        { name: "Vivek Nadella", role: "Programming Team", avatar, },        
+        { name: "Harshvardan Nihilani", role: "Programming Team", avatar, },
+        { name: "Abheek Amin", role: "Mechanical Team", avatar, },
+        { name: "Shastha Venkatesh", role: "Mechanical Team", avatar, },
+        { name: "Yashvir Hingorani", role: "Mechanical Team", avatar, },
+        { name: "Ishaan Ghai", role: "Mechanical Team", avatar, },
+        { name: "Atharv Gupta", role: "Mechanical Team", avatar, },
+        { name: "Dhairya Punatar", role: "Mechanical Team", avatar, },
+        { name: "Nisarg Akolia", role: "Operations Team", avatar, },
+
 
 
       ).map((v, i) => (

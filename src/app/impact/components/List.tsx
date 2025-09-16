@@ -1,7 +1,7 @@
 import React from "react";
-import lego from "../../../../public/impact/lego.png";
-import school from "../../../../public/impact/school.png";
-import demo from "../../../../public/impact/demo.png";
+import ninjahacks from "../../../../public/impact/Ninjahacks.png";
+import yt from "../../../../public/impact/yt.png";
+import np from "../../../../public/impact/np.jpg";
 import Image from "next/image";
 
 export default function List() {
@@ -9,25 +9,31 @@ export default function List() {
     <div className="relative mb-10 mt-20">
       {[
         {
-          title: "FIRST Lego League",
-          subtitle: "Mentoring Other FIRST Teams",
+          title: "Annual International Hackathon",
+          subtitle: "NinjaHacks",
           description:
-            "Our team mentors FLL teams. FIRST Lego League is the robotics league for elementary and middle schoolers. We volunteer at FIRST events to give back to the NYC FIRST community and remedy referee shortages at FLL and FTC qualifiers. Many of our volunteers were among the first youth FLL referees, setting a precedent to allow more youth volunteers to participate. We are also teaching FLL to a local Girl Scouts troop that we met last school year at  the STEAM Dream robot demo. They are a pre-rookie team, competing in FLL next year! Finally, we along with FTC 310 mentor two FLL teams in Puerto Rico weekly via Zoom. In the words of their team coach, Lizmarie, “When they meet with you, they get inspired.”",
-          src: lego,
+          <>
+            "NinjaHacks is a virtual hackathon hosted by the members of the FTC team Ninjabotics. Open to students aged 13-18 from middle or high school, the event welcomes participants of all experience levels. With over <strong>1 million dollars </strong> in prizes, participants can submit projects in various categories and attend workshops to help guide them through the process. The hackathon features 9 technical expert judges from leading companies like Amazon, Indeed, DoorDash, Azure, Airbnb, Instacart, and Meta. Join our Discord server for updates and more information."
+          </>,
+          src: ninjahacks,
         },
         {
-          title: "At Our School",
-          subtitle: "StuySplash, Educating Others",
+          title: "On Youtube",
+          subtitle: "Ninjabotics, an education channel",
           description:
-            "Team 479 holds events at our school so we can give back to our own community. Every year, in December, all of Stuyvesant Robotics holds a conference called Stuy Splash where people from the three teams can give presentations about robotics for teams all around New York City. Around 200 people attend the conference every year. This year, we gave presentations on FTC Programming using Command Base, Innovative Ways to Upgrade Robots (alongside 310), and Rendering in Fusion360. In addition, we are actively involved in school events. We are always there to promote Stuyvesant Robotics during school open house events and alumni events.",
-          src: school,
+          <>
+            "Ninjabotics has made a significant impact in the STEM community, reaching over 23,000+ views and 330 subscribers on our educational YouTube channel. Our content taught students worldwide to excel in Python programming, CAD design, and more. By sharing our expertise, we're not just teaching; we're building a global community of learners who are equipped to make their own mark on the world of technology."
+          </>,
+          src: yt,
         },
         {
-          title: "Lessons & Robot Demonstrations",
-          subtitle: "Inspiring and Spreading FIRST",
+          title: "Community Partners",
+          subtitle: "Non-Profit Collaborations",
           description:
-            "We hold robot demonstrations and lessons online and in person to spread FIRST and engineering to a wide audience. We held a robot demo in Cornell Tech for the ACMSCF Symposium with many world-renowned international engineering researchers. By participating, we put FIRST robotics on a global radar. We also held the STEAM Dream Earth Day, where we showed park visitors how to make a bot that could draw patterns, and let them drive our robot to get them excited about robotics. This is also where we met the Girl Scouts troop that we mentor! Lastly, throughout the spring and summer, we taught weekly lessons on CAD using Onshape to students at the Science High School in Cabanatuan City, Philippines.",
-          src: demo,
+          <>
+            "We’re proud to partner with mission-driven nonprofits to widen access to STEM. With <strong>HYPE</strong>, whose focus on sustainable solutions to global challenges mirrors our FTC team’s values, we co-led STEM workshops and mentoring that blend robotics with real-world problem-solving. With <strong>STEM4ALL</strong> in Baku, Azerbaijan, we delivered joint virtual workshops, interactive engineering sessions, and resource-sharing initiatives that opened new doors for under-resourced students. And with <strong>The Youth Tutoring Project</strong>, we paired innovative robotics education with personalized tutoring, inspiring and equipping hundreds of learners. Together, these collaborations amplify our impact—bringing hands-on STEM, mentorship, and practical skills to underserved communities locally and abroad."
+          </>,
+          src: np,
         },
       ].map((v, i) => (
         <React.Fragment key={i}>
@@ -38,7 +44,7 @@ export default function List() {
             } pt-20 items-center`}
           >
             <div className="p-10 bg-white shadow-md rounded-lg">
-              <p className="text-blue-500 tracking-wide text-lg sm:text-xl lg:text-2xl mb-1 font-medium">
+              <p className="text-red-500 tracking-wide text-lg sm:text-xl lg:text-2xl mb-1 font-medium">
                 {v.title}
               </p>
               <h3 className="lg:text-3xl tracking-wide font-medium sm:text-2xl text-xl mb-4">
@@ -50,10 +56,11 @@ export default function List() {
             </div>
             <Image
               src={v.src}
-              alt="Image: FTC Team 479 team members helping the local community at the event being described."
+              alt="Image: FTC Team 26014 team members helping the local community at the event being described."
               className={`w-4/5 ${
                 i % 2 === 0 ? "lg:ml-6" : "lg:mr-6"
-              } mt-8 lg:mt-0 lg:w-2/5 rounded-lg`}
+              } mt-8 lg:mt-0 lg:w-2/5 rounded-lg
+                ${["Annual International Hackathon", "On Youtube", "Community Partners"].includes(v.title) ? "border-4 border-black" : ""}`}
             />
           </div>
         </React.Fragment>

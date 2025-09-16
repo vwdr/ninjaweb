@@ -17,16 +17,16 @@ export default function Timeline({
           onClick={() => v.description && setActive(i)}
         >
           <div
-            className={`border-t w-3 mr-2 ${i === active && "border-blue-700"}`}
+            className={`border-t w-3 mr-2 ${i === active && "border-red-700"}`}
           />
           <span
             className={`inline-block tracking-widest rounded-lg font-light text-xs mr-2 text-gray-500
-              ${i === active && "text-blue-700"}`}
+              ${i === active && "text-red-700"}`}
           >
             {2024 - i}:
           </span>
           <button
-            className={`relative block px-4 py-2 my-4 rounded-lg hover:bg-blue-100 hover:-translate-y-0.5 hover:text-blue-600 duration-150 ${i === active ? "bg-blue-50 text-blue-600" : "text-slate-700"} ${!v.description && "cursor-not-allowed"}`}
+            className={`relative block px-4 py-2 my-4 rounded-lg hover:bg-red-100 hover:-translate-y-0.5 hover:text-red-600 duration-150 ${i === active ? "bg-red-50 text-red-600" : "text-slate-700"} ${!v.description && "cursor-not-allowed"}`}
           >
             <span className="inline-block tracking-wide rounded-lg text-sm">
               {v.name}

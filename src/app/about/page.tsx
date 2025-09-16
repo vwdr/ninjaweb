@@ -7,9 +7,9 @@ import Background from "@/components/Background";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About | Stuy Fusion 479",
+  title: "About | Ninjabotics 26014",
   description:
-    "Meet our talented team of students from Stuyvesant High School. Although we all come from various backgrounds, our common interest in STEM brings us together. As a team, we are dedicated to exploring the exciting world of robotics and competing in the FIRST Tech Challenge.",
+    "Meet our talented team of students from Edison, New Jersey. Although we all come from various backgrounds, our common interest in STEM brings us together. As a team, we are dedicated to exploring the exciting world of robotics and competing in the FIRST Tech Challenge.",
 };
 
 export default function About() {

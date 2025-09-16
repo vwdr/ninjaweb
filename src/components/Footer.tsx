@@ -13,16 +13,16 @@ export default function Copyright({ theme }: { theme: "dark" | "light" }) {
           theme === "light" ? "text-gray-50" : " text-gray-500"
         }`}
       >
-        Copyright © StuyFusion 2023
+        Copyright © Ninjabotics 2024. All rights reserved.
       </div>
       <div className="text-center">
-        <a href="https://www.youtube.com/@stuyfusion">
+        <a href="https://www.youtube.com/@ninjabotics">
           <AiOutlineYoutube className="inline-block w-7 h-7 mt-4 text-gray-600 hover:text-gray-700 cursor-pointer duration-150" />
         </a>
-        <a href="https://github.com/fusion479">
+        <a href="https://github.com/ninjabotics">
           <AiOutlineGithub className="inline-block w-7 h-7 mt-4 ml-4 text-gray-600 hover:text-gray-700 cursor-pointer duration-150" />
         </a>
-        <a href="https://www.instagram.com/stuyfusion/">
+        <a href="https://www.instagram.com/ninjabotics/">
           <AiOutlineInstagram className="inline-block w-7 h-7 mt-4 ml-4 text-gray-600 hover:text-gray-700 cursor-pointer duration-150" />
         </a>
       </div>

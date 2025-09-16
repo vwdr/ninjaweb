@@ -7,9 +7,9 @@ import Head from "next/head";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Stuy Fusion 479",
+  title: "Ninjabotics 26014",
   description:
-    "Stuy Fusion is an award-winning FIRST Tech Challenge team based in New York City. Our mission is to create a robot viable for the highest levels of competition while staying true to the principles of FIRST by giving back to our communities.",
+    "Ninjabotics is an award-winning FIRST Tech Challenge team based in Edison, New Jersey. Our mission is to create a robot viable for the highest levels of competition while staying true to the principles of FIRST by giving back to our communities.",
 };
 
 export default function RootLayout({

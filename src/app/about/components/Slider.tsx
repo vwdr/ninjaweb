@@ -64,7 +64,7 @@ export default function Slider() {
             className={`mr-12 rounded-lg ${
               i % 6 === 0 ? "-rotate-6" : i % 3 === 0 && "rotate-6"
             }`}
-            alt="Looper image slider: FTC Team 479 team members at various events and being community members."
+            alt="Looper image slider: FTC Team 26014 team members at various events and being community members."
           />
         ))}
       </Marquee>{" "}

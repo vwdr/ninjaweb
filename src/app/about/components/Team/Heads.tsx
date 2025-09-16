@@ -6,10 +6,11 @@ import elizabeth from "../../../../../public/team/elizabeth.jpg"
 
 export default function Heads() {
   return (
-    <div className="gap-10 grid auto-rows-fr grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 mt-20">
-      { new Array(
+    //classnName="gap-10 grid auto-rows-fr grid-cols-1 sm:grid-cols-2"
+    <div className="">
+      {/* { new Array(
         {
-          name: "Jason Zhao",
+          name: "Abheek Amin",
           role: "Head of Engineering",
           avatar: jason,
           description:
@@ -17,7 +18,7 @@ export default function Heads() {
         },
 
         {
-          name: "Owen Shi",
+          name: "Harshvardan Nihalani",
           role: "Head of Programming",
           avatar: owen,
           description:
@@ -25,7 +26,7 @@ export default function Heads() {
         },
 
         {
-          name: "Elizabeth Chen",
+          name: "Nisarg Akolia",
           role: "Head of Marketing",
           avatar: elizabeth,
           description:
@@ -53,7 +54,7 @@ export default function Heads() {
             {v.description}
           </p>
         </div>
-      ))}
+      ))} */}
     </div>
   );
 }

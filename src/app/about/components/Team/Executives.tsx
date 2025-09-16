@@ -1,22 +1,23 @@
 import Image from "next/image";
 import avatar from "../../../../../public/team/avatar.webp";
-import victoria from "../../../../../public/team/victoria.jpg";
+import ved from "../../../../../public/team/ved.jpg";
 import megan from "../../../../../public/team/megan.jpg";
 
 export default function Executives() {
   return (
-    <div className="gap-10 grid auto-rows-fr grid-cols-1 sm:grid-cols-2">
-      {new Array(
+    //className = "gap-10 grid auto-rows-fr grid-cols-1 sm:grid-cols-2"
+    <div className=""> 
+      {/* {new Array(
         {
-          name: "Victoria Reguyal",
+          name: "Ved Dwivedi",
           role: "President",
-          avatar: victoria,
+          avatar: ved,
           description:
-            "I’m a senior and I joined Team 479 as a freshman to learn about engineering and electronics while having fun with robots. Though I’ve been interested in STEM since elementary school, I started out with hardly any relevant experience. But in FTC, I have been a part of a warm community with people who push each other to learn and achieve more. Outside of school, I like to spend my time reading, playing games, and exploring the city.",
+            "I’m a junior and I created Team 26014 with my friends as a sophomore to learn about engineering and electronics while having fun with robots. I’ve been interested in STEM since elementary school and have been invovled with FIRST since 4th grade. In FTC, I have been a part of a warm community with people who push each other to learn and achieve more.",
         },
 
         {
-          name: "Megan Chan",
+          name: "Vivek Nadella",
           role: "Vice President",
           avatar: megan,
           description:
@@ -42,7 +43,7 @@ export default function Executives() {
             </p>
           </div>
         </div>
-      ))}
+      ))} */}
     </div>
   );
 }

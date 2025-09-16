@@ -10,10 +10,14 @@ export default function Background({
   children: React.ReactNode;
 }) {
   const [offsetY, setOffsetY] = useState(0);
-  const handleScroll = () => setOffsetY(window.scrollY);
+  const [isRobots, setIsRobots] = useState(false);
 
   useEffect(() => {
+    const handleScroll = () => setOffsetY(window.scrollY);
     window.addEventListener("scroll", handleScroll);
+
+    // Set pathname on client
+    setIsRobots(window.location.pathname === "/robots");
 
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
@@ -24,9 +28,9 @@ export default function Background({
       animate={{ opacity: 1 }}
       transition={{ duration: 1 }}
       className={
-        window.location.pathname !== "/robots"
-          ? "relative overflow-hidden pb-16 pt-20 lg:pt-32"
-          : "relative overflow-hidden pb-16"
+        isRobots
+          ? "relative overflow-hidden pb-16"
+          : "relative overflow-hidden pb-16 pt-20 lg:pt-32"
       }
     >
       <Image

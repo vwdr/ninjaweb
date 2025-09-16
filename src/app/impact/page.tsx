@@ -6,9 +6,9 @@ import Background from "@/components/Background";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Impact | Stuy Fusion 479",
+  title: "Impact | Ninjabotics 26014",
   description:
-    "StuyFusion is committed to giving back to the community through outreach that inspires the next generation of engineers and problem-solvers. We have interacted with almost 1500 people in both local and international communities over the past year. Learn more about our impact.",
+    "Ninjabotics is committed to giving back to the community through outreach that inspires the next generation of engineers and problem-solvers. We have interacted with almost 1500 people in both local and international communities over the past year. Learn more about our impact.",
 };
 
 export default function Outreach() {
